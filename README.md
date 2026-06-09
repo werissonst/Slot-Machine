@@ -1,2 +1,2 @@
-  #SLOT MACHINE PROJECT IN PYTHON
-  Just for learning
+  <h1>SLOT MACHINE PROJECT IN PYTHON</h1>
+  <p>Just for learning</p>
